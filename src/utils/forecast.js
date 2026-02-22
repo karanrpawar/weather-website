@@ -15,7 +15,7 @@ const forecast = (latitude, longitude, callback) => {
     } else {
       callback(
         undefined,
-        `Weather is ${body.current.weather_descriptions[0]} and it is currently ${body.current.temperature} degrees out. It feels like ${body.current.feelslike} degrees out.`,
+        `Weather is ${body.current.weather_descriptions[0]} and it is currently ${body.current.temperature} degrees out. It feels like ${body.current.feelslike} degrees out. Humidity is ${body.current.humidity}%.`,
       );
     }
   });
